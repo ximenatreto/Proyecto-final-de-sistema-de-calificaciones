@@ -1,0 +1,17 @@
+Resumen general
+dato,valor
+total_alumnos,6
+aprobados,5
+reprobados,1
+promedio_general,6.97
+promedio_mayor,10.0
+promedio_menor,0.0
+fecha_reporte,2026-06-02 10:23:11
+
+"Resumen por grupo, materia y turno"
+grupo,materia,turno,total_alumnos,aprobados,reprobados,promedio
+2A-Agropecuario,Programacion,Matutino,2,2,0,7.83
+2B-Agropecuario,Matematicas,Vespertino,1,1,0,8.43
+4A-Ofimatica,Matematicas,Matutino,1,1,0,7.73
+4A-Ofimatica,Programacion,Matutino,1,1,0,10.0
+4B-Agropecuario,Ingles,Vespertino,1,0,1,0.0

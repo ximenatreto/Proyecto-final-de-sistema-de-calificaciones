@@ -1,0 +1,7 @@
+matricula,nombre,grupo,materia,turno,parcial1,tareas1,asistencias1,parcial2,tareas2,asistencias2,parcial3,tareas3,asistencias3,tareas_total,asistencias_total,promedio,estado,rendimiento,beca,observaciones,fecha
+100001,Ana Lopez,2A-Agropecuario,Programacion,Matutino,9.2,19,10,8.8,18,9,9.5,20,10,57,29,9.28,APROBADO,Excelente,Si,Buen desempeno general.,2026-06-02 10:19:06
+100002,Carlos Perez,2A-Agropecuario,Programacion,Matutino,5.5,12,8,6.0,14,8,6.4,15,9,41,25,6.38,APROBADO,Suficiente,No,Debe reforzar ejercicios practicos.,2026-06-02 10:19:06
+100003,Mariana Ruiz,2B-Agropecuario,Matematicas,Vespertino,7.8,17,9,8.1,18,9,8.5,19,10,54,28,8.43,APROBADO,Bueno,No,Participacion constante.,2026-06-02 10:19:06
+112305,ivan rodriguez,4A-Ofimatica,Matematicas,Matutino,10.0,20,10,5.0,10,5,8.0,16,10,46,25,7.73,APROBADO,Bueno,Si,,2026-06-02 10:18:06
+113304,sarahi rocha,4A-Ofimatica,Programacion,Matutino,10.0,20,10,10.0,20,10,10.0,20,10,60,30,10.0,APROBADO,Excelente,Si,,2026-06-02 10:21:57
+112509,meredid sariñana,4B-Agropecuario,Ingles,Vespertino,0.0,0,0,0.0,0,0,0.0,0,0,0,0,0.0,REPROBADO,Insuficiente,Si,,2026-06-02 10:22:59

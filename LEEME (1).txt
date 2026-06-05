@@ -1,0 +1,79 @@
+PROYECTO PYGRADE - SISTEMA DE CALIFICACIONES
+
+ORDEN DE LOS ARCHIVOS
+
+1. login.py
+   Es el archivo principal para iniciar el proyecto.
+   Muestra el login con usuarios, contrasenas, colores cambiantes y logo.
+
+2. bienvenida.py
+   Muestra la pantalla de bienvenida con voz, logo difuminado, texto animado,
+   fecha, barra de carga y boton para continuar.
+
+3. main.py
+   Contiene el menu principal del sistema de calificaciones.
+
+4. formulario_registro.py
+   Formulario 1. Sirve para registrar alumnos, calificaciones, tareas,
+   asistencias y observaciones.
+
+5. formulario_consulta.py
+   Formulario 2. Sirve para buscar alumnos y consultar sus datos.
+
+6. formulario_reportes.py
+   Formulario 3. Sirve para ver reportes y generar archivos CSV y DB.
+
+7. sistema_datos.py
+   Contiene las funciones, validaciones, calculos, manejo de CSV y bases de datos.
+
+8. logo_de_proyecto.png
+   Logo original del proyecto.
+
+9. logo_login.png
+   Logo preparado para que se vea correctamente en el login.
+
+10. logo_bienvenida_difuminado.png
+   Logo usado como fondo suave en la bienvenida.
+
+11. logo_bienvenida_fondo.png
+   Logo preparado como fondo centrado de la pantalla de bienvenida.
+
+12. icono_menu.png, icono_registro.png, icono_consulta.png, icono_reportes.png
+   Dibujos usados para hacer mas visual el menu y los formularios.
+
+
+COMO EJECUTAR
+
+Abre esta carpeta en Visual Studio Code y ejecuta:
+
+login.py
+
+Despues de iniciar sesion, aparece la bienvenida.
+Al presionar "Entrar al sistema", se abre el menu principal.
+
+NAVEGACION
+
+En cada formulario hay un boton "Volver al menu" para regresar al menu principal.
+Tambien hay un boton "Cerrar sesion" para volver a la pantalla de login.
+El menu principal tambien incluye la opcion "Cerrar sesion".
+
+
+USUARIOS Y CONTRASENAS
+
+eva       -> eva123
+america   -> america123
+meredid   -> meredid123
+kimberly  -> kimberly123
+gael      -> gael123
+yosmar    -> yosmar123
+
+
+ARCHIVOS QUE GENERA EL SISTEMA
+
+Cuando uses el sistema, se pueden generar estos archivos:
+
+alumnos_calificaciones.csv
+resumen_grupo.csv
+alumnos.db
+historial.db
+estadisticas.db
